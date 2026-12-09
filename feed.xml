@@ -4,10 +4,17 @@
     <title>Bogleheads Passive Indexing Guild</title>
     <link>https://bogleheads-passive-indexing-guild.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 07:26:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 07:07:00 GMT</lastBuildDate>
     <atom:link href="https://bogleheads-passive-indexing-guild.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                    <item>
+                                                                                                                                                                                                                                                                        <item>
+      <title>📅 Today's Fresh Pick: Acquisitions &amp; First-Time Buyers (Reddit)</title>
+      <link>https://www.reddit.com/r/FirstTimeHomeBuyer/</link>
+      <guid isPermaLink="false">https://jibranpcccc.github.io/bogleheads-passive-indexing-guild/#bogleheads-passive-indexing-guild-reddit-16-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 07:07:00 GMT</pubDate>
+      <description>Newly verified community added to Bogleheads Passive Indexing Guild: Entry strategies, FHA/conventional financing nuances, and acquisition checklists for emerging investors.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Homeowners &amp; Renovation Value Network (Reddit)</title>
       <link>https://www.reddit.com/r/homeowners/</link>
       <guid isPermaLink="false">https://jibranpcccc.github.io/bogleheads-passive-indexing-guild/#bogleheads-passive-indexing-guild-reddit-15-2026-12-08</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://jibranpcccc.github.io/bogleheads-passive-indexing-guild/#bogleheads-passive-indexing-guild-forum-20261106-1-2026-11-06</guid>
       <pubDate>Fri, 06 Nov 2026 06:07:30 GMT</pubDate>
       <description>Newly verified community added to Bogleheads Passive Indexing Guild: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: TechCrunch Official Channel (Telegram)</title>
-      <link>https://t.me/techcrunch</link>
-      <guid isPermaLink="false">https://jibranpcccc.github.io/bogleheads-passive-indexing-guild/#bogleheads-passive-indexing-guild-telegram-20261104-1-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 06:07:25 GMT</pubDate>
-      <description>Newly verified community added to Bogleheads Passive Indexing Guild: Breaking technology news, startup funding rounds, Big Tech earnings, and Silicon Valley analysis.</description>
     </item>
   </channel>
 </rss>
